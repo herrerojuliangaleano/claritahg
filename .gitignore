@@ -1,0 +1,45 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+**/.venv/
+**/venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local env files
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Local storage / private data
+backend/storage/
+storage/
+credentials.json
+token.json
+*credentials*.json
+*token*.json
+
+# Frontend generated files
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Logs
+*.log
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

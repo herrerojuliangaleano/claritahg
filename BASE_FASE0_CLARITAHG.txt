@@ -1,0 +1,1 @@
+Base Fase 0 limpia para iniciar parches. No contiene .venv, storage, .env, tokens ni .git.

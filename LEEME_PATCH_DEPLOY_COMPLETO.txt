@@ -1,0 +1,21 @@
+Patch Deploy Completo - ClaritaHG Sodera
+
+Este patch deja preparada la app para:
+- backend local en puerto 8010
+- ngrok fijo https://claritahg.ngrok.app
+- frontend en Render apuntando a /api
+- .env completo estilo ElectroGV
+- setup local por PowerShell
+- actualizar venv con requirements.txt en cada parche
+
+Aplicar:
+1) Copiar el contenido de este patch encima de C:\Sistemas\claritahg-sodera
+2) Ejecutar:
+   powershell -ExecutionPolicy Bypass -File .\setup_local_claritahg.ps1 -FrontendUrl "https://TU-FRONTEND.onrender.com"
+3) Iniciar con iniciar_claritahg_sodera.bat
+
+Cada parche futuro:
+- copiar archivos
+- correr powershell -ExecutionPolicy Bypass -File .\actualizar_venv.ps1
+- iniciar backend/ngrok
+- redeploy Render si cambió frontend

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: claritahg-frontend
+    runtime: static
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: frontend/dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://claritahg.ngrok.app/api
